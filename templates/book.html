@@ -1,0 +1,14 @@
+<html>
+<head>
+    <title>Kitob sahifasi</title>
+</head>
+    <body>
+    <div style="text-align: center;">
+        <h2>Kitoblar ro'yhati</h2>
+    {% for book in books %}
+    {{ book.title }}<br>
+    {% endfor %}
+        </div>
+
+    </body>
+</html>

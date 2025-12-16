@@ -1,0 +1,14 @@
+<html>
+<head>
+    <title>Odam sahifasi</title>
+</head>
+    <body>
+    <div style="text-align: center;">
+        <h2>Odamlar ro'yhati</h2>
+    {% for person in persons %}
+    {{ person.name }}<br>
+    {% endfor %}
+        </div>
+
+    </body>
+</html>
